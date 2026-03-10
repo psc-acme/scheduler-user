@@ -1,0 +1,36 @@
+{
+    "name": "psc-acme/scheduler-user",
+    "description": "Package scheduler-user for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\SchedulerUser\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "firebase/php-jwt": "^6.0",
+        "psr/cache": "^3.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
